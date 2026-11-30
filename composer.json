@@ -3,7 +3,8 @@
   "description": "Silverstripe admin fields that let you provide more description content",
   "type": "silverstripe-vendormodule",
   "require": {
-    "silverstripe/cms": "^6.0"
+    "silverstripe/cms": "^6.0",
+    "silverstripe/framework": "^6.3.10"
   },
   "license": "BSD-3-Clause",
   "authors": [
